@@ -1,0 +1,7 @@
+{
+  "name": "ALETS",
+  "description": "A secure dormitory check-in system that verifies students via unique codes before revealing their identity and logging late arrival reasons.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
